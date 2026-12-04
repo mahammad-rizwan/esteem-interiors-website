@@ -13,7 +13,7 @@ export const COMPANY = {
   phoneHref: 'tel:+919341818210',
   whatsapp: '918147367609',
   whatsappDisplay: '+91 81473 67609',
-  email: 'enquire@esteeminteriors.in',
+  email: 'esteeminteriorsblr@gmail.com',
   address: ['#7, Lalbagh Fort Road, Doddamavalli', 'Mavalli, Bengaluru, Karnataka 560004'],
   mapsLink: 'https://www.google.com/maps/place/Esteem+Interiors+%26+Consultant/@12.9547443,77.581497,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae15002a5eeda7:0x16253d3a0ee996b3!8m2!3d12.9547443!4d77.581497!16s%2Fg%2F11ymjywyfc',
   mapsEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5!2d77.581497!3d12.9547443!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae15002a5eeda7%3A0x16253d3a0ee996b3!2sEsteem%20Interiors%20%26%20Consultant!5e0!3m2!1sen!2sin!4v1761500000000!5m2!1sen!2sin',
@@ -23,7 +23,7 @@ export const WHATSAPP_MESSAGE = "Hi Esteem Interiors, I'm interested in your int
 export const WHATSAPP_URL = `https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
 export const SOCIALS = [
-  { id: 'instagram', label: 'Instagram', handle: '@esteem.constructions', href: 'https://www.instagram.com/esteem.constructions' },
+  { id: 'instagram', label: 'Instagram', handle: '@esteem.consultants', href: 'https://www.instagram.com/esteem.consultants' },
   { id: 'whatsapp', label: 'WhatsApp', handle: COMPANY.whatsappDisplay, href: WHATSAPP_URL },
 ];
 
