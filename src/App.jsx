@@ -11,14 +11,17 @@ import ProjectDetail from './pages/ProjectDetail';
 import Services from './pages/Services';
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
+import { PAGES, SITE_URL } from '../scripts/routes.mjs';
 
-const TITLES = {
-  '/': 'Esteem Interiors & Consultants | Interior Design & Construction, Bengaluru',
-  '/about': 'About Us | Esteem Interiors & Consultants',
-  '/projects': 'Projects | Esteem Interiors & Consultants',
-  '/services': 'Services | Esteem Interiors & Consultants',
-  '/contact': 'Contact | Esteem Interiors & Consultants',
-};
+// Keep <title>, description and canonical in step with the route (same data the static pages are built from).
+function applySeo(pathname) {
+  const path = pathname.replace(/\/+$/, '') || '/';
+  const page = PAGES[path];
+  if (!page) return;
+  document.title = page.title;
+  document.querySelector('meta[name="description"]')?.setAttribute('content', page.description);
+  document.querySelector('link[rel="canonical"]')?.setAttribute('href', SITE_URL + (path === '/' ? '/' : path + '/'));
+}
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -32,7 +35,7 @@ function ScrollManager() {
     return () => clearTimeout(t);
   }, [pathname, hash]);
   useEffect(() => {
-    if (TITLES[pathname]) document.title = TITLES[pathname];
+    applySeo(pathname);
   }, [pathname]);
   return null;
 }
