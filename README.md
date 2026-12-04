@@ -2,7 +2,7 @@
 
 Five-page React site (Home, About Us, Projects, Services, Contact) in the "Scandi Oak" theme.
 
-**Live:** https://mahammad-rizwan.github.io/esteem-interiors-website/
+**Live:** https://esteeminteriorsconsultants.com/ (GitHub Pages, custom domain via Namecheap DNS)
 
 ## Run
 
